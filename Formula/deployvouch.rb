@@ -1,28 +1,28 @@
 class Deployvouch < Formula
   desc "Checks that a deploy really happened, gates Terraform plans, signs a receipt"
   homepage "https://deployvouch.com"
-  version "0.8.0"
+  version "0.8.1"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/dlasisi7/deployvouch/releases/download/v0.8.0/deployvouch_darwin_arm64.tar.gz"
-      sha256 "e2d2461a5f236e13be24773005dc21bb8adba66ffec63ddff2286a4ce9d8fa49"
+      url "https://github.com/dlasisi7/deployvouch/releases/download/v0.8.1/deployvouch_darwin_arm64.tar.gz"
+      sha256 "10cd3dbf5f7f234de9f573704d8dd330a40e0fd8c108d033c29ec0125bdce4e2"
     end
     on_intel do
-      url "https://github.com/dlasisi7/deployvouch/releases/download/v0.8.0/deployvouch_darwin_amd64.tar.gz"
-      sha256 "f643b68b4a35e429515f12b74c95cfe85509c1d23a666b08fe63759a506b88c7"
+      url "https://github.com/dlasisi7/deployvouch/releases/download/v0.8.1/deployvouch_darwin_amd64.tar.gz"
+      sha256 "4cc8377ad146f720a0dd79c55b589eba7e29a9bfdf569695b79b55ab04548f2c"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/dlasisi7/deployvouch/releases/download/v0.8.0/deployvouch_linux_arm64.tar.gz"
-      sha256 "b7e417b6a8d3e19d808dc17e9f893a6e09c1c405cc8d39e39845902b535e4497"
+      url "https://github.com/dlasisi7/deployvouch/releases/download/v0.8.1/deployvouch_linux_arm64.tar.gz"
+      sha256 "1c78acbf1e49642f77652dd1f9967e8b9b68a59263479df6f897db69e970ca0c"
     end
     on_intel do
-      url "https://github.com/dlasisi7/deployvouch/releases/download/v0.8.0/deployvouch_linux_amd64.tar.gz"
-      sha256 "6c850e11a4ad4c17c111015a530162d44584bcf4a5a2dc4c9d05e68c0df15461"
+      url "https://github.com/dlasisi7/deployvouch/releases/download/v0.8.1/deployvouch_linux_amd64.tar.gz"
+      sha256 "6046830bf1dc6d521712ca28bc04ec62c2a5fa60f77c16776a1dd4ff7a086890"
     end
   end
 
